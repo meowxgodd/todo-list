@@ -1,0 +1,39 @@
+.container {
+	max-width: 700px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	gap: 8px
+}
+
+#categories {
+	display: flex;
+	overflow-x: auto;
+	gap: 5px;
+}
+
+.createCategoryBlock {
+	display: flex;
+	gap: 6px;
+
+}
+
+.input,
+.btn {
+	padding: 10px;
+	border: 1px solid #000000;
+	border-radius: 10px;
+}
+
+.input {
+	flex: 1;
+}
+
+.btn {
+	cursor: pointer;
+}
+
+
+.completed {
+	text-decoration: line-through;
+}
